@@ -10,3 +10,6 @@ The GUI has a few functions :
 ### Robots:
 1) Manual drive - The user has an option to choose where will the robot will go.
 2) Automatic drive - The user second option is to let the machine run the robots in the most efficient way.
+### Game Table:
+1) Option A - Shows the number of games the user played,the current level and a table of the user top score.
+2) Option B - Shows the position of the player in all levels compared to everyone.
